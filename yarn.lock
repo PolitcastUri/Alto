@@ -668,10 +668,10 @@ css-tree@^3.2.1:
     mdn-data "2.27.1"
     source-map-js "^1.2.1"
 
-cssnano@10.1.0:
-  version "10.1.0"
-  resolved "https://registry.yarnpkg.com/cssnano/-/cssnano-10.1.0.tgz#db39fa15012d4f59ea8ba2c2de610ce8030892e4"
-  integrity sha512-aOiQXXC3wYkxLRizjNgyCVewbnkORJxa/tfAlMIagHrJvihzkhlzHDd2gm+qs5yLUXTQDB96BhWORCa8t2kVfg==
+cssnano@10.1.1:
+  version "10.1.1"
+  resolved "https://registry.yarnpkg.com/cssnano/-/cssnano-10.1.1.tgz#eb572cdf73e4d53598d5ed3684bbea8b4cd3902e"
+  integrity sha512-zYenkTu+/EP6oYn48ysClhPMxBRBTgyUqUS7kVLdnFVFDNDJAg7FyYKoRfdqobK+j0TVe19juq61CgtUfO2uXw==
   dependencies:
     "@colordx/core" "^7.5.0"
     "@csstools/css-tokenizer" "^4.0.3"
